@@ -1,0 +1,187 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* APP LAYOUT */
+.app {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f9;
+}
+
+.app.dark {
+  background: #121212;
+  color: white;
+}
+
+/* HEADER */
+.app-header {
+  background: #ffffff;
+  padding: 18px 30px;
+  border-bottom: 1px solid #ddd;
+}
+
+.app.dark .app-header {
+  background: #1e1e1e;
+  border-bottom: 1px solid #333;
+}
+
+.app-header h2 {
+  margin: 0;
+}
+
+/* FOOTER */
+.app-footer {
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  background: #f1f1f1;
+  border-top: 1px solid #ddd;
+}
+
+.app.dark .app-footer {
+  background: #1e1e1e;
+  border-top: 1px solid #333;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #1e1e2f, #23234a);
+  padding: 20px;
+  color: white;
+}
+
+.sidebar button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.sidebar button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.logout-btn {
+  background: crimson;
+  border: none;
+}
+
+/* CONTENT */
+.content-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  padding: 30px;
+  flex: 1;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+}
+
+.app.dark .card {
+  background: #1f1f1f;
+  color: white;
+}
+
+/* FORMS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 15px;
+}
+
+input, select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.app.dark input,
+.app.dark select {
+  background: #2a2a2a;
+  color: white;
+  border: 1px solid #555;
+}
+
+/* BUTTONS */
+button {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.primary {
+  background: #1677ff;
+  color: white;
+  border: none;
+}
+
+.danger {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #ddd;
+}
+
+.app.dark th,
+.app.dark td {
+  border-bottom: 1px solid #444;
+}
+
+/* USERS */
+.user-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.grid {
+  margin-bottom: 15px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;   /* space between Edit & Delete */
+}
+
+.card input,
+.card select {
+  margin-bottom: 12px;  /* space between input boxes */
+}
+
+.primary {
+  width: auto;          /* remove full width */
+  padding: 8px 18px;    /* smaller button */
+  font-size: 14px;
+  border-radius: 6px;
+}
