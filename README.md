@@ -11,7 +11,7 @@ A full-stack web application developed as the internship project.
 - Java
 - Spring Boot
 - Hibernate / JPA
-- MySQL
+- PostgreSQL
 - React.js
 - REST APIs
 
