@@ -53,6 +53,10 @@ Placement-Management-System/
 ```
 
 ## Screenshots
+### System Architecture
+Architecture Diagram with database schema.
+![Architecture](screenshots/architecture-diagram.png)
+
 ### Login Page
 User authentication screen with password visibility toggle.
 ![Login Page](screenshots/login-page.png)
